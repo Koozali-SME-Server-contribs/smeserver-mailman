@@ -1,0 +1,44 @@
+<lexicon lang="da">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Konfigurer Mailman mailing liste</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>Nedenstående optioner vil konfigurere din Mailman mailing liste. </p> <p> Mailmans webinterface er <a href="/mailman/listinfo">her</a>.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>Mailman</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>Fejl: Der opstod en fejl i forbindelse med opdatering af Mailman konfigurationen</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>Mailman konfigurationen er opdateret.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>Følgende værdier håndterer den nuværende status på Mailman mailing liste på denne server. Vælg de ønskede værdier og tryk gem</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>Status på Mailman</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>Hvis der vælges privat, vil kun LAN have adgang til dette element, offentlig vil give adgang for hele internettet</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>Archives access</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>Administrative tjenester</trans>
+    </entry>
+
+
+</lexicon>

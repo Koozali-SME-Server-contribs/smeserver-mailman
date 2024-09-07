@@ -1,0 +1,44 @@
+<lexicon lang="it">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Configura il gestore di mailing list Mailman</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>Le opzioni sotto riportate configureranno Mailman mailing list manager.</p> <p>L'interfaccia WEB di Mailman è:  <a href="/mailman/listinfo">here</a>.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>Mailman</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>ERRORE: si è verificato un errore aggiornando la configurazione di Mailman.</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>La configurazione di Mailman è stata aggiornata con successo.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>Il controllo seguente gestisce le stato corrente di Mailman su questo server. Selezionare il valore desiderato e salvare il pannello.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>Stato di Mailman</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>Se selezionato come privato solo la LAN potrà accedere aquesto elemento, pubblico darà l'accesso a tutta la rete Internet.</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>Accesso agli Archivi</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>Accesso amministrativo</trans>
+    </entry>
+
+
+</lexicon>

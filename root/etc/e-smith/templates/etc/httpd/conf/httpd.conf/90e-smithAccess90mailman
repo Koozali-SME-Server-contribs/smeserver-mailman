@@ -1,0 +1,24 @@
+#------------------------------------------------------------
+# mailman directories
+#------------------------------------------------------------
+
+<Directory /usr/lib/mailman/cgi-bin>
+    Options ExecCGI
+    Require { (($mailman{access} || 'public' ) eq "public" ) ?  "all granted": "ip $localAccess";}
+</Directory>
+
+<Directory /var/lib/mailman/archives/public>
+    Options Indexes Includes FollowSymLinks
+    Require { (($mailman{archivesaccess} || 'private' ) eq "public" ) ?  "all granted": "ip $localAccess";}
+</Directory>
+
+<Directory /var/lib/mailman/archives/private>
+    Options Indexes Includes FollowSymLinks
+    Require { (($mailman{archivesaccess} || 'private' ) eq "public" ) ?  "all granted": "ip $localAccess";}
+</Directory>
+        
+<LocationMatch ^/mailman/(admin|admindb|rmlist|create|private)>
+    Require { (($mailman{adminaccess} || 'private' ) eq "public" ) ?  "all granted": "ip $localAccess";}
+</LocationMatch>
+
+

@@ -1,0 +1,44 @@
+<lexicon lang="de">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Mailman-Mailinglistenverwaltung einrichten</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>Die unten stehenden Optionen dienen zur Konfiguration Ihrer Mailman-Mailinglistenverwaltung.</p><p>Das Mailman-Webinterface befindet sich <a href="/mailman/listinfo">hier</a>.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>Mailman</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>FEHLER: Beim Aktualisieren der Konfiguration von Mailman ist ein Fehler aufgetreten.</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>Die Mailman-Konfiguration wurde erfolgreich aktualisiert.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>Das folgende Kontrollfeld steuert den aktuellen Status der Mailman-Mailinglistenverwaltung auf diesem Server. Wählen Sie den gewünschten Wert und speichern Sie das Panel.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>Mailman-Status</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>If selected as private only LAN will access to this element, public will give access to all Internet</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>Archives access</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>Administrative Dienste</trans>
+    </entry>
+
+
+</lexicon>

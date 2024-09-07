@@ -1,0 +1,44 @@
+<lexicon lang="bg">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Конфигурация на диспечера на пощенски списъци Mailman</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>Настройките по-долу ще конфигурират диспечера на пощенски списъци Mailman.</p> <p>Уеб интерфейса на mailman е <a href="/mailman/listinfo">тук</a>.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>Mailman</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>ГРЕШКА: Възникна грешка при актуализация на конфигурацията на Mailman.</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>Конфигурацията на Mailman бе успешно актуализирана.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>Следващите контроли управляват текущото състояние на диспечера на пощенски списъци Mailman на този сървър. Изберете желаната стойност и запишете настройките.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>Състояние на Mailman</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>If selected as private only LAN will access to this element, public will give access to all Internet</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>Archives access</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>Административни услуги</trans>
+    </entry>
+
+
+</lexicon>

@@ -1,0 +1,44 @@
+<lexicon lang="zh-tw">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>設定Mailman郵件表列管理員</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>下方選項將設定Mailman郵件表列管理員。</p> <p>mailman網路介面<a href="/mailman/listinfo">在此</a>。</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>Mailman電子郵件收發軟體</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>錯誤：更新Mailman設定檔時發生錯誤。</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>Mailman設定檔成功更新。</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>以下的控制功能是管理目前此伺服器上Mailman郵件表列管理員的狀態。選擇想要的數值並儲存於此控制台。</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>Mailman狀態</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>If selected as private only LAN will access to this element, public will give access to all Internet</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>Archives access</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>管理</trans>
+    </entry>
+
+
+</lexicon>

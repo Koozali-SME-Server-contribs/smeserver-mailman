@@ -1,0 +1,12 @@
+commit 45d1ffc0a1fa838d06eda9ab2a9901a0fb5f1546
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jun 20 01:38:55 2014 +0200
+
+    * Fri Jun 20 2014 stephane de Labrusse <stephdl@de-labrusse.fr> 1.5.0-1.sme
+    - Initial release to sme9
+
+commit d05699eacd465f518ce93326d2340e375ea18f66
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jun 20 01:35:24 2014 +0200
+
+    first commit to SME Server 9

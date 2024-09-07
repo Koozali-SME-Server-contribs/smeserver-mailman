@@ -1,0 +1,44 @@
+<lexicon lang="zh-cn">
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>配置mailman邮件列表管理器</trans>
+    </entry>
+    <entry>
+        <base>FIRST_DESC</base>
+        <trans><![CDATA[ <p>下面的选项将会应用于Mailman管理器。</p> <p>Mailman的web页面是 <a href="/mailman/listinfo">here</a>.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>Mailman</base>
+        <trans>mailman</trans>
+    </entry>
+    <entry>
+        <base>ERR_UPDATE</base>
+        <trans>错误: 更新Mainman 配置时出错。</trans>
+    </entry>
+    <entry>
+        <base>SUCCESS</base>
+        <trans>Mailman 配置已经更新。</trans>
+    </entry>
+    <entry>
+        <base>STATUS_DESC</base>
+        <trans>The following control manages the current status of the Mailman mailing list manager on this server. Select the desired value and save the panel.</trans>
+    </entry>
+    <entry>
+        <base>STATUS_LABEL</base>
+        <trans>mailman状态</trans>
+    </entry>
+    <entry>
+        <base>ACCESS_DESC</base>
+        <trans>If selected as private only LAN will access to this element, public will give access to all Internet</trans>
+    </entry>
+    <entry>
+        <base>ARCHIVES_ACCESS</base>
+        <trans>IMAP 服务器访问</trans>
+    </entry>
+    <entry>
+        <base>ADMIN_ACCESS</base>
+        <trans>管理</trans>
+    </entry>
+
+
+</lexicon>
