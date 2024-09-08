@@ -10,7 +10,7 @@ Summary: Mailman configuration for SME server.
 %define name smeserver-mailman
 Name: %{name}
 %define version 1.5.0
-%define release 22
+%define release 23
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -18,12 +18,12 @@ Group: Applications/Internet
 Source: %{name}-%{version}.tar.xz
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base
-Requires: e-smith-release >= 10.0
-Requires: e-smith-apache >= 2.6.0-19
+Requires: smeserver-base
+Requires: smeserver-release >= 10.0
+Requires: smeserver-apache >= 2.6.0-19
 Requires: mailman >= 2.1.9-20.el5.sme
-Requires: e-smith-formmagick >= 1.4.0-12
-BuildRequires: e-smith-devtools >= 1.13.1-03
+Requires: smeserver-formmagick >= 1.4.0-12
+BuildRequires: smeserver-devtools >= 1.13.1-03
 Obsoletes: e-smith-mailman
 Provides: e-smith-mailman
 AutoReqProv: no
@@ -33,6 +33,9 @@ AutoReqProv: no
 Add Mailman integration to the SME server.
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.5.0-23.sme
+- Fix e-smith references in smeserver-mailman [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 1.5.0-22.sme
 - Roll up patches and move to git repo [SME: 12338]
 
