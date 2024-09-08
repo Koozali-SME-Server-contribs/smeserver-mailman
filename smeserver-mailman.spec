@@ -5,12 +5,13 @@
 # avoid brp bytecompile
 %define __os_install_post %{nil}
 %define  debug_package %{nil}
+%define _binaries_in_noarch_packages_terminate_build 0
 
 Summary: Mailman configuration for SME server.
 %define name smeserver-mailman
 Name: %{name}
 %define version 1.5.0
-%define release 23
+%define release 24
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -33,6 +34,9 @@ AutoReqProv: no
 Add Mailman integration to the SME server.
 
 %changelog
+* Sun Sep 08 2024 Brian Read <brianr@koozali.org> 1.5.0-24.sme
+- add define to stop Arch in package failure
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.5.0-23.sme
 - Fix e-smith references in smeserver-mailman [SME: 12732]
 
